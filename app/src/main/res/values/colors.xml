@@ -4,14 +4,16 @@
     <color name="primaryDark">#075B55</color>
     <color name="deepBlue">#083B4C</color>
     <color name="softBlue">#E8F7F5</color>
-    <color name="backgroundColor">#F5F8F8</color>
+    <color name="backgroundColor">#F7F7F6</color>
     <color name="cardColor">#FFFFFF</color>
-    <color name="textDark">#102A2E</color>
-    <color name="textGray">#61777A</color>
+    <color name="textDark">#181918</color>
+    <color name="textGray">#737573</color>
     <color name="danger">#D94A4A</color>
     <color name="success">#178A62</color>
     <color name="accent">#FFB547</color>
     <color name="paleTeal">#DDF3F0</color>
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
+    <color name="divider">#E8E9E7</color>
+    <color name="panelTint">#FAFAF9</color>
 </resources>

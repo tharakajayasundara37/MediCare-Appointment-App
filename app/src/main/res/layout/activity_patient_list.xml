@@ -10,7 +10,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Patients"
-        android:textSize="28sp"
+        android:textSize="24sp"
         android:textStyle="bold"
         android:textColor="@color/textDark" />
 
@@ -19,18 +19,18 @@
         android:layout_width="match_parent"
         android:layout_height="55dp"
         android:layout_marginTop="20dp"
-        android:text="➕ Add New Patient"
+        android:text="+  Add patient"
         android:textAllCaps="false"
         android:textColor="@android:color/white"
         android:textSize="18sp"
-        android:backgroundTint="@color/primaryBlue" />
+        android:backgroundTint="@color/black" />
 
     <EditText
         android:id="@+id/etSearchPatient"
         android:layout_width="match_parent"
         android:layout_height="52dp"
         android:layout_marginTop="18dp"
-        android:background="@drawable/bg_soft_card"
+        android:background="@drawable/bg_input_outline"
         android:hint="Search patient..."
         android:paddingStart="18dp"
         android:paddingEnd="18dp"

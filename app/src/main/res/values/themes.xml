@@ -15,4 +15,17 @@
         <item name="android:textSize">15sp</item><item name="android:textStyle">bold</item>
     </style>
     <style name="HiddenDashboardView"><item name="android:layout_width">0dp</item><item name="android:layout_height">0dp</item><item name="android:visibility">gone</item></style>
+    <style name="CalendarDay">
+        <item name="android:layout_width">62dp</item><item name="android:layout_height">58dp</item><item name="android:layout_marginEnd">8dp</item>
+        <item name="android:background">@drawable/bg_calendar_day</item><item name="android:gravity">center</item><item name="android:textAlignment">center</item>
+        <item name="android:textColor">@color/textGray</item><item name="android:textSize">11sp</item><item name="android:lineSpacingExtra">3dp</item>
+    </style>
+    <style name="CalendarDaySelected" parent="CalendarDay"><item name="android:background">@drawable/bg_calendar_day_selected</item><item name="android:textColor">@color/white</item><item name="android:textStyle">bold</item></style>
+    <style name="KanbanColumn"><item name="android:layout_width">260dp</item><item name="android:layout_height">wrap_content</item><item name="android:layout_marginEnd">12dp</item><item name="android:orientation">vertical</item></style>
+    <style name="KanbanHeader"><item name="android:layout_width">match_parent</item><item name="android:layout_height">44dp</item><item name="android:background">@drawable/bg_column_header</item><item name="android:gravity">center_vertical</item><item name="android:orientation">horizontal</item><item name="android:paddingHorizontal">13dp</item></style>
+    <style name="BoardCard">
+        <item name="android:layout_width">match_parent</item><item name="android:layout_height">148dp</item><item name="android:layout_marginTop">9dp</item><item name="android:background">@drawable/bg_board_card</item>
+        <item name="android:clickable">true</item><item name="android:focusable">true</item><item name="android:gravity">start</item><item name="android:padding">16dp</item>
+        <item name="android:textColor">@color/textDark</item><item name="android:textSize">13sp</item><item name="android:lineSpacingExtra">2dp</item><item name="android:textStyle">bold</item>
+    </style>
 </resources>

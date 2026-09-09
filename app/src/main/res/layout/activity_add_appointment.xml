@@ -15,43 +15,48 @@
             android:layout_height="wrap_content"
             android:text="Create Appointment"
             android:textColor="@color/textDark"
-            android:textSize="28sp"
+            android:textSize="24sp"
             android:textStyle="bold" />
 
         <EditText
             android:id="@+id/etPatientName"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="54dp"
             android:layout_marginTop="24dp"
+            android:background="@drawable/bg_input_outline"
             android:hint="Patient Name" />
 
         <EditText
             android:id="@+id/etPatientPhone"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input_outline"
             android:hint="Patient Phone Number"
             android:inputType="phone" />
 
         <EditText
             android:id="@+id/etDoctorName"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input_outline"
             android:hint="Doctor Name" />
 
         <EditText
             android:id="@+id/etAppointmentDate"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input_outline"
             android:hint="Select Appointment Date" />
 
         <EditText
             android:id="@+id/etAppointmentTime"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_input_outline"
             android:hint="Select Appointment Time" />
 
         <Button
@@ -59,7 +64,7 @@
             android:layout_width="match_parent"
             android:layout_height="55dp"
             android:layout_marginTop="30dp"
-            android:backgroundTint="@color/primaryBlue"
+            android:backgroundTint="@color/black"
             android:text="Save Appointment"
             android:textAllCaps="false"
             android:textColor="@color/white" />
